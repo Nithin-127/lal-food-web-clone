@@ -1,0 +1,370 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  
+}
+
+body {
+  background-image: url(https://www.lalfoods.com/images/body-bg.jpg);
+  background-repeat: no-repeat;
+  background-position: 200px;
+  background-size: auto;
+}
+
+.section1 {
+  background-image: url(https://www.lalfoods.com/images/hero-bg.jpg);
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position-x: 55%;
+  background-position-y: 100%;
+}
+
+
+#head1 {
+  color: white;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+
+#head2 {
+  color: white;
+  font-family: "BodoniBook", serif;
+  font-size: 64px;
+  font-weight: 400;
+  text-transform: capitalize;
+}
+
+
+@font-face {
+  font-family: "BodoniBook";
+  src: url("fonts/BodoniSvtyTwoITCTTBook.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.text-warning {
+  font-family: "BodoniBook", serif;
+  font-size: 62px;
+  font-weight: 450;
+}
+
+.button text-center{
+  background: rgb(255, 255, 83);
+}
+
+
+
+#slider1 {
+  position: relative;
+  top: 50px;
+}
+
+#slider2 {
+  position: relative;
+  left: auto;
+  top: 50px;
+}
+
+#line1 {
+  width: 100px;
+  height: 5px;
+  background-color: red;
+  position: relative;
+  left: 600px;
+}
+
+#head4 {
+  font-size: 40px;
+  font-family: "BodoniBook", serif;
+}
+
+.img-fluid {
+  border-top-right-radius: 60px;
+  border-bottom-left-radius: 60px;
+}
+
+.img-fluid:hover {
+  box-shadow: rgba(4, 4, 7, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(2, 7, 12, 0.35) 0px -2px 6px 0px inset;
+}
+
+.imag1 {
+  transition: transform 0.3s ease;
+}
+
+.imag1:hover {
+  transform: scale(1.1);
+}
+
+.card .btn:hover {
+  background-color: #ffc107 !important;
+}
+
+.card .i:hover {
+  color: white !important;
+}
+
+.card-text {
+  font-family: "BodoniBook", serif;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.d-flex .btn-success {
+  transition: transform 0.3s ease;
+}
+
+.d-flex .btn-success:hover {
+  transform: scale(1.1);
+}
+
+.d-flex .btn-warning {
+  transition: transform 0.3s ease;
+}
+.d-flex .btn-warning:hover {
+  transform: scale(1.1);
+}
+
+.app_section {
+  background-image: url("https://www.lalfoods.com/images/app-bg.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  color: rgb(255, 255, 255);
+  font-size: 16px;
+  font-weight: 400;
+  min-height: 807px;
+  line-height: 24px;
+  padding-bottom: 175px;
+  padding-top: 225px;
+  text-align: left;
+  width: 100%;
+}
+
+.detail-box h2 {
+  font-size: 36px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.detail-box h2 span {
+  color: #ffe23b;
+}
+
+.detail-box p {
+  color: #eaeaea;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.btn-outline-warning{
+  background-color: #ffc107;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight:8px;
+  border-radius: 25px;
+  cursor: not-allowed;
+}
+
+.img-box .box-img {
+  max-width: 100%;
+  height: auto;
+}
+
+.head5 {
+  font-family: "BodoniBook", serif;
+  font-size: 40px;
+}
+
+.head10 {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.card-text1 {
+  text-align: center;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+@media (max-width: 850px) {
+  .app_section {
+    background-size: cover;
+  }
+
+  .detail-box h2 {
+    font-size: 28px;
+  }
+
+  .detail-box p {
+    font-size: 14px;
+  }
+
+  .download_btn {
+    font-size: 16px;
+    padding: 8px 16px;
+  }
+
+  .img-box .box-img {
+    max-height: 300px;
+  }
+}
+
+@media (max-width: 576px) {
+  .detail-box h2 {
+    font-size: 24px;
+  }
+
+  .detail-box p {
+    font-size: 13px;
+  }
+
+  .download_btn {
+    font-size: 14px;
+    padding: 6px 13px;
+  }
+
+  .img-box .box-img {
+    max-height: 200px;
+  }
+  .image3 {
+    width: 300px;
+  }
+}
+
+.testimonials-slider .slick-prev:before,
+.testimonials-slider .slick-next:before {
+  color: blue;
+}
+
+.footer {
+  background-image: url("https://www.lalfoods.com/images/footer-bg.png");
+  background-position-x: 50%;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  
+}
+
+.footerhead{
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+}
+
+
+
+
+
+@media (max-width: 1200px) {
+  .imag1 {
+    width: 200px;
+    width: 200px;
+  }
+  #line1 {
+    left: 400px;
+  }
+}
+
+@media (max-width: 992px) {
+  .text-warning {
+    font-size: 50px;
+  }
+
+  #head2 {
+    font-size: 50px;
+  }
+
+  .description {
+    font-size: 12px;
+  }
+  .imag1 {
+    width: 200px;
+    width: 200px;
+  }
+
+  #line1 {
+    left: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .text-warning {
+    font-size: 30px;
+  }
+
+  #head2 {
+    font-size: 30px;
+  }
+  .description {
+    font-size: 10px;
+  }
+  .imag1 {
+    width: 150px;
+    width: 150px;
+  }
+
+  .your-slider .slide {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #line1 {
+    left: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .text-warning {
+    font-size: 23px;
+  }
+
+  #head2 {
+    font-size: 23px;
+  }
+  .imag1 {
+    width: 140px;
+    width: 140px;
+  }
+  .your-slider .slide {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #line1 {
+    left: 140px;
+  }
+}
+
+@media (max-width: 420px) {
+  .text-warning {
+    font-size: 21px;
+  }
+
+  #head2 {
+    font-size: 21px;
+  }
+  .imag1 {
+    width: 140px;
+    width: 140px;
+  }
+
+  .your-slider .slidefx {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+  }
+  #line1 {
+    left: 100px;
+  }
+}
